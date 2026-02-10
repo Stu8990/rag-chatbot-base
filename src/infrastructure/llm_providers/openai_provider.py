@@ -35,16 +35,13 @@ class OpenAILanguageModel(LanguageModel):
         self,
         api_key: str,
         model: str = "gpt-4o-mini",
+        max_tokens: int = 500,
+        temperature: float = 0.7,
     ):
-        """
-        Initialize OpenAI LLM.
-
-        Args:
-            api_key: OpenAI API key
-            model: Model identifier (e.g., gpt-4o-mini, gpt-4o)
-        """
         self._api_key = api_key
         self._model = model
+        self._max_tokens = max_tokens
+        self._temperature = temperature
         self._client: OpenAI | None = None
 
     @property

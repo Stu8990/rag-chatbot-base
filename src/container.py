@@ -104,11 +104,11 @@ def create_container(settings: Settings) -> Container:
     message_provider: Optional[MessageProvider] = None
     webhook_service: Optional[WebhookService] = None
 
-    if settings.messaging.twilio_account_sid and settings.messaging.twilio_auth_token:
+    if settings.messaging.account_sid and settings.messaging.auth_token:
         message_provider = TwilioMessageProvider(
-            account_sid=settings.messaging.twilio_account_sid,
-            auth_token=settings.messaging.twilio_auth_token,
-            whatsapp_number=settings.messaging.twilio_whatsapp_number,
+            account_sid=settings.messaging.account_sid,
+            auth_token=settings.messaging.auth_token,
+            whatsapp_number=settings.messaging.whatsapp_number,
         )
         webhook_service = WebhookService(
             message_provider=message_provider,

@@ -1,0 +1,82 @@
+Crea una presentacion profesional y visualmente atractiva de 10 slides. El tema es un chatbot inteligente para empresas que responde por WhatsApp usando inteligencia artificial. El tono debe ser ejecutivo, claro y sin jerga tecnica. Usa un diseno moderno, corporativo y limpio. Aqui esta el contenido para cada slide:
+
+SLIDE 1 - PORTADA
+Titulo: "Chatbot Inteligente con IA"
+Subtitulo: "Atencion automatizada por WhatsApp con conocimiento de tu empresa"
+Nota: Usa una imagen relacionada con inteligencia artificial o chatbots
+
+SLIDE 2 - EL PROBLEMA ACTUAL
+Titulo: "Los Desafios de la Atencion al Cliente"
+- Los clientes hacen las mismas preguntas una y otra vez (horarios, precios, servicios, ubicacion)
+- El equipo humano pierde tiempo respondiendo consultas repetitivas
+- Fuera del horario laboral nadie responde, y se pierden oportunidades de venta
+- Los chatbots tradicionales dan respuestas genericas que no representan a tu empresa
+- Resultado: clientes frustrados y oportunidades perdidas
+
+SLIDE 3 - NUESTRA SOLUCION
+Titulo: "Un Asistente Virtual que Conoce tu Negocio"
+- Imagina un empleado virtual disponible 24/7 que conoce toda la informacion de tu empresa
+- Responde por WhatsApp de forma natural, como si fuera una persona real
+- Solo responde con informacion real de tu negocio, nunca se inventa datos
+- Tu decides que sabe: le das documentos con tus productos, servicios, precios, politicas, y el chatbot aprende de eso
+- Si no tiene la respuesta, lo dice honestamente en lugar de inventar
+
+SLIDE 4 - COMO FUNCIONA (SIMPLE)
+Titulo: "Asi de Simple Funciona"
+Mostrar un flujo visual sencillo con 4 pasos:
+Paso 1: El cliente escribe una pregunta por WhatsApp (ejemplo: "Que servicios ofrecen?")
+Paso 2: El sistema busca la respuesta en los documentos de tu empresa
+Paso 3: La inteligencia artificial genera una respuesta clara y natural usando esa informacion
+Paso 4: El cliente recibe la respuesta en segundos, directo en su WhatsApp
+Nota al pie: "Todo esto sucede en menos de 3 segundos"
+
+SLIDE 5 - EL CONOCIMIENTO LO CONTROLAS TU
+Titulo: "Tu Empresa, Tu Conocimiento"
+- El chatbot solo sabe lo que tu le enseñas
+- Le das documentos con la informacion de tu negocio: catalogo de productos, lista de precios, preguntas frecuentes, politicas de la empresa, horarios de atencion
+- Actualizar es facil: cambias el documento y el chatbot se actualiza
+- No necesitas programar nada para cambiar el contenido
+- Ejemplo: Si cambias tus precios, solo actualizas el documento de precios y el chatbot ya responde con los nuevos valores
+
+SLIDE 6 - CANAL DE ATENCION: WHATSAPP
+Titulo: "Donde ya Estan tus Clientes: WhatsApp"
+- WhatsApp es la app mas usada en Latinoamerica con mas de 400 millones de usuarios
+- No necesitas que el cliente descargue nada nuevo, ya tiene WhatsApp
+- La experiencia es natural: el cliente escribe como si hablara con una persona
+- Atencion 24 horas, 7 dias a la semana, sin descanso
+- Se puede escalar: atiende 1 o 1000 clientes al mismo tiempo sin contratar mas personal
+
+SLIDE 7 - BENEFICIOS PARA EL NEGOCIO
+Titulo: "Beneficios Concretos"
+- Disponibilidad 24/7: Nunca pierdes un cliente por no responder a tiempo
+- Reduccion de costos: Menos carga para el equipo de soporte, que se enfoca en casos complejos
+- Respuestas consistentes: Siempre da la misma informacion correcta, sin errores humanos
+- Escalabilidad: Atiende a multiples clientes simultaneamente sin costo adicional
+- Satisfaccion del cliente: Respuestas inmediatas y precisas mejoran la experiencia
+- Control total: Tu decides que informacion maneja el chatbot
+
+SLIDE 8 - TECNOLOGIA DE RESPALDO
+Titulo: "Tecnologia Confiable Detras del Sistema"
+Explicar sin tecnicismos:
+- Inteligencia Artificial de ultima generacion (misma tecnologia detras de ChatGPT)
+- Sistema de busqueda inteligente que encuentra la informacion exacta en tus documentos
+- Conexion segura con WhatsApp a traves de Twilio (plataforma de comunicaciones usada por empresas como Uber, Airbnb y Netflix)
+- Arquitectura preparada para crecer: funciona igual de bien con 10 clientes que con 10,000
+- Codigo abierto y personalizable: se adapta a las necesidades especificas de cada empresa
+
+SLIDE 9 - CASOS DE USO
+Titulo: "Donde se Puede Aplicar"
+- Restaurantes: Menu, horarios, reservaciones, ubicacion
+- Clinicas y consultorios: Servicios, precios, agenda de citas, preparacion para examenes
+- Tiendas y e-commerce: Catalogo de productos, precios, disponibilidad, politicas de devolucion
+- Inmobiliarias: Propiedades disponibles, precios, requisitos, agenda de visitas
+- Instituciones educativas: Oferta academica, requisitos de inscripcion, costos, fechas importantes
+- Cualquier negocio que reciba preguntas frecuentes por WhatsApp
+
+SLIDE 10 - CIERRE Y SIGUIENTE PASO
+Titulo: "Lleva tu Atencion al Cliente al Siguiente Nivel"
+- Resumen: Un chatbot que conoce tu negocio, responde por WhatsApp y trabaja 24/7
+- Facil de implementar y de actualizar
+- Tu controlas la informacion que maneja
+- Llamado a la accion: "Agenda una demo y ve como funciona con la informacion de TU empresa"
+- Datos de contacto o QR para agendar

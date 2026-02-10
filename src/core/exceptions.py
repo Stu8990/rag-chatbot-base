@@ -64,6 +64,12 @@ class ValidationError(ApplicationError):
     pass
 
 
+class RAGError(ApplicationError):
+    """Raised when RAG pipeline operations fail."""
+
+    pass
+
+
 class WebhookError(ApplicationError):
     """Raised when webhook processing fails."""
 

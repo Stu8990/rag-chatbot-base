@@ -36,16 +36,13 @@ class GroqLanguageModel(LanguageModel):
         self,
         api_key: str,
         model: str = "llama-3.1-8b-instant",
+        max_tokens: int = 500,
+        temperature: float = 0.7,
     ):
-        """
-        Initialize Groq LLM.
-
-        Args:
-            api_key: Groq API key
-            model: Model identifier (e.g., llama-3.1-8b-instant)
-        """
         self._api_key = api_key
         self._model = model
+        self._max_tokens = max_tokens
+        self._temperature = temperature
         self._client: OpenAI | None = None
 
     @property

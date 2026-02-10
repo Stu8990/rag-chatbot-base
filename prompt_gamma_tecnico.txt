@@ -1,0 +1,88 @@
+Crea una presentacion profesional de 10 slides sobre un proyecto de software llamado "RAG Chatbot Base". El tono debe ser tecnico pero accesible, con un diseño moderno y limpio. Aqui esta el contenido para cada slide:
+
+SLIDE 1 - PORTADA
+Titulo: "RAG Chatbot Base"
+Subtitulo: "Chatbot Inteligente con Retrieval-Augmented Generation"
+Descripcion corta: Arquitectura SOLID con FastAPI, ChromaDB y LLMs para construir asistentes virtuales con conocimiento personalizado. Incluye integracion con WhatsApp via Twilio.
+
+SLIDE 2 - EL PROBLEMA
+Titulo: "El Problema"
+- Los chatbots tradicionales dependen del entrenamiento general de la IA y no conocen informacion especifica de tu negocio
+- Las respuestas son genericas y muchas veces incorrectas (alucinaciones)
+- Actualizar el conocimiento de un modelo requiere re-entrenamiento costoso
+- No hay control sobre que informacion usa la IA para responder
+
+SLIDE 3 - LA SOLUCION: RAG
+Titulo: "La Solucion: Retrieval-Augmented Generation"
+- RAG combina busqueda semantica + generacion con IA
+- El chatbot busca informacion relevante en TUS documentos antes de responder
+- Respuestas precisas basadas en datos reales, no en suposiciones
+- Actualizas el conocimiento simplemente agregando o modificando documentos
+- Flujo: Pregunta del usuario -> Busqueda semantica en documentos -> Contexto relevante + LLM -> Respuesta precisa
+
+SLIDE 4 - STACK TECNOLOGICO
+Titulo: "Stack Tecnologico"
+- Backend: FastAPI (Python) - Framework web asincrono de alto rendimiento
+- Embeddings: Sentence Transformers (all-MiniLM-L6-v2) - Convierte texto en vectores semanticos
+- Base de Datos Vectorial: ChromaDB - Almacena y busca documentos por similitud semantica
+- LLM: Groq (Llama 3.1) / OpenAI (GPT-4o) - Genera respuestas en lenguaje natural
+- Mensajeria: Twilio - Integracion con WhatsApp para atencion al cliente
+- Infraestructura: Docker, Docker Compose
+
+SLIDE 5 - ARQUITECTURA DEL SISTEMA
+Titulo: "Arquitectura del Sistema"
+Mostrar las 4 capas del sistema:
+1. Capa API: Endpoints REST (Chat, Documentos, Health, Webhook WhatsApp)
+2. Capa de Servicios: ChatService (orquestacion), RAGService (indexacion y busqueda), WebhookService (WhatsApp)
+3. Capa Core: Interfaces abstractas y modelos de datos (principio SOLID de inversion de dependencias)
+4. Capa Infraestructura: Implementaciones concretas (Groq, OpenAI, ChromaDB, Twilio, SentenceTransformers)
+
+SLIDE 6 - PRINCIPIOS SOLID
+Titulo: "Principios SOLID Aplicados"
+- S - Responsabilidad Unica: Cada servicio tiene una sola responsabilidad (RAGService solo indexa y busca, ChatService solo orquesta el chat)
+- O - Abierto/Cerrado: Se pueden agregar nuevos proveedores de LLM sin modificar codigo existente
+- L - Sustitucion de Liskov: ChromaDB e InMemoryStore son intercambiables como VectorStore
+- I - Segregacion de Interfaces: Interfaces pequenas y especificas (Embedder, VectorStore, LLM, MessageProvider)
+- D - Inversion de Dependencias: Los servicios dependen de abstracciones, no de implementaciones concretas
+
+SLIDE 7 - FLUJO DE CHAT CON RAG
+Titulo: "Flujo de Conversacion"
+Mostrar el flujo paso a paso:
+1. Usuario envia mensaje (API REST o WhatsApp)
+2. El mensaje se convierte en vector con SentenceTransformers
+3. Se buscan los chunks mas relevantes en ChromaDB (Top-K con umbral de similitud)
+4. Se construye un prompt con el contexto encontrado
+5. Se envia al LLM (Groq/OpenAI) con historial de conversacion
+6. La respuesta se devuelve al usuario con fuentes y nivel de confianza
+
+SLIDE 8 - ENDPOINTS DE LA API
+Titulo: "API RESTful"
+- GET /health - Estado de salud de la aplicacion y sus componentes
+- POST /api/chat - Enviar mensaje y recibir respuesta con RAG (incluye fuentes y confianza)
+- POST /api/documents/index - Indexar documentos desde un directorio (Markdown y texto)
+- GET /api/documents/stats - Estadisticas de documentos indexados
+- DELETE /api/documents - Limpiar todos los documentos
+- POST /api/webhook/twilio - Webhook para recibir mensajes de WhatsApp
+- Documentacion automatica con Swagger UI en /docs
+
+SLIDE 9 - CARACTERISTICAS CLAVE
+Titulo: "Caracteristicas Destacadas"
+- Multiples proveedores LLM: Groq (rapido y gratuito) y OpenAI (GPT-4o)
+- Chunking inteligente: Division de documentos con overlap configurable para no perder contexto
+- Historial de conversacion: Mantiene las ultimas 5 interacciones para respuestas coherentes
+- Retry con backoff exponencial: Reintentos automaticos ante fallos de API
+- Scoring de confianza: Cada respuesta incluye un nivel de confianza y las fuentes utilizadas
+- WhatsApp listo: Integracion completa con Twilio para atencion via WhatsApp
+- Docker ready: Despliegue con un solo comando usando Docker Compose
+
+SLIDE 10 - COMO EMPEZAR
+Titulo: "Inicio Rapido"
+Pasos:
+1. Clonar el repositorio
+2. Copiar .env.example a .env y configurar API keys
+3. Crear entorno virtual: python -m venv venv
+4. Instalar dependencias: pip install -r requirements.txt
+5. Iniciar servidor: uvicorn src.main:app --reload
+6. Indexar documentos: POST /api/documents/index
+7. Chatear: POST /api/chat o conectar WhatsApp con Twilio + ngrok
+Mensaje final: "Personaliza el conocimiento de tu chatbot simplemente agregando documentos"

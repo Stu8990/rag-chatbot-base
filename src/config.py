@@ -19,7 +19,7 @@ class AppSettings(BaseSettings):
     host: str = "0.0.0.0"
     port: int = 8000
 
-    model_config = SettingsConfigDict(env_prefix="APP_")
+    model_config = SettingsConfigDict(env_prefix="APP_", env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
 
 class LLMSettings(BaseSettings):
@@ -32,7 +32,7 @@ class LLMSettings(BaseSettings):
     max_tokens: int = 500
     temperature: float = 0.7
 
-    model_config = SettingsConfigDict(env_prefix="LLM_")
+    model_config = SettingsConfigDict(env_prefix="LLM_", env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
 
 class VectorDBSettings(BaseSettings):
@@ -43,7 +43,7 @@ class VectorDBSettings(BaseSettings):
     documents_dir: str = "./data/documents"
     embedding_model: str = "all-MiniLM-L6-v2"
 
-    model_config = SettingsConfigDict(env_prefix="VECTOR_")
+    model_config = SettingsConfigDict(env_prefix="VECTOR_", env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
 
 class RAGSettings(BaseSettings):
@@ -56,17 +56,17 @@ class RAGSettings(BaseSettings):
     confidence_threshold: float = 0.7
     enable_reranking: bool = False
 
-    model_config = SettingsConfigDict(env_prefix="RAG_")
+    model_config = SettingsConfigDict(env_prefix="RAG_", env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
 
 class MessagingSettings(BaseSettings):
     """Messaging provider settings (Twilio)."""
 
-    twilio_account_sid: str = ""
-    twilio_auth_token: str = ""
-    twilio_whatsapp_number: str = ""
+    account_sid: str = ""
+    auth_token: str = ""
+    whatsapp_number: str = ""
 
-    model_config = SettingsConfigDict(env_prefix="TWILIO_")
+    model_config = SettingsConfigDict(env_prefix="TWILIO_", env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
 
 class Settings(BaseSettings):
